@@ -116,6 +116,7 @@
     "systeminformation": "^5.31.17",
     "tmp": "^0.2.7",
     "unzipper": "^0.12.5",
+    "basic-ftp": "^6.2.7",
     "dompurify": "^3.4.12",
     "ip-address": "^10.2.0",
     "postcss": "^8.5.11",
